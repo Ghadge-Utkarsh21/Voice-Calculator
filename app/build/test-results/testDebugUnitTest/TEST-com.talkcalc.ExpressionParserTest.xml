@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.talkcalc.ExpressionParserTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-10-28T18:46:44.037Z" hostname="LAPTOP-DCHKDSDC" time="0.038">
+  <properties/>
+  <testcase name="testPowersAndFactorials" classname="com.talkcalc.ExpressionParserTest" time="0.01"/>
+  <testcase name="testLogarithms" classname="com.talkcalc.ExpressionParserTest" time="0.02"/>
+  <testcase name="testTrigonometryDegreesAndRadians" classname="com.talkcalc.ExpressionParserTest" time="0.002"/>
+  <testcase name="testBasicArithmetic" classname="com.talkcalc.ExpressionParserTest" time="0.001"/>
+  <testcase name="testDivisionByZero" classname="com.talkcalc.ExpressionParserTest" time="0.001"/>
+  <testcase name="testNumberToWords" classname="com.talkcalc.ExpressionParserTest" time="0.0"/>
+  <testcase name="testPrecedenceAndParentheses" classname="com.talkcalc.ExpressionParserTest" time="0.002"/>
+  <testcase name="testSquareRoot" classname="com.talkcalc.ExpressionParserTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

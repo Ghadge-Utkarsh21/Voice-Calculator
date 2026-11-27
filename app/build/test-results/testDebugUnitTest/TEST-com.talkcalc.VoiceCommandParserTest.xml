@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.talkcalc.VoiceCommandParserTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-10-28T18:46:43.986Z" hostname="LAPTOP-DCHKDSDC" time="0.047">
+  <properties/>
+  <testcase name="testScientificVoiceCommands" classname="com.talkcalc.VoiceCommandParserTest" time="0.034"/>
+  <testcase name="testBasicCalculations" classname="com.talkcalc.VoiceCommandParserTest" time="0.002"/>
+  <testcase name="testControlAndNavigationCommands" classname="com.talkcalc.VoiceCommandParserTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,189 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.talkcalc"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="24"
+8-->INJECTED
+9        android:targetSdkVersion="35" />
+9-->INJECTED
+10
+11    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+11-->D:\calculator\app\src\main\AndroidManifest.xml:5:5-71
+11-->D:\calculator\app\src\main\AndroidManifest.xml:5:22-68
+12    <uses-permission android:name="android.permission.VIBRATE" />
+12-->D:\calculator\app\src\main\AndroidManifest.xml:6:5-66
+12-->D:\calculator\app\src\main\AndroidManifest.xml:6:22-63
+13
+14    <queries>
+14-->D:\calculator\app\src\main\AndroidManifest.xml:8:5-15:15
+15        <intent>
+15-->D:\calculator\app\src\main\AndroidManifest.xml:9:9-11:18
+16            <action android:name="android.speech.RecognitionService" />
+16-->D:\calculator\app\src\main\AndroidManifest.xml:10:13-72
+16-->D:\calculator\app\src\main\AndroidManifest.xml:10:21-69
+17        </intent>
+18        <intent>
+18-->D:\calculator\app\src\main\AndroidManifest.xml:12:9-14:18
+19            <action android:name="android.intent.action.TTS_SERVICE" />
+19-->D:\calculator\app\src\main\AndroidManifest.xml:13:13-72
+19-->D:\calculator\app\src\main\AndroidManifest.xml:13:21-69
+20        </intent>
+21    </queries>
+22
+23    <permission
+23-->[androidx.core:core:1.16.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\201b7e5aac5f3b03c25e928dc47b17d3\transformed\core-1.16.0\AndroidManifest.xml:22:5-24:47
+24        android:name="com.talkcalc.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+24-->[androidx.core:core:1.16.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\201b7e5aac5f3b03c25e928dc47b17d3\transformed\core-1.16.0\AndroidManifest.xml:23:9-81
+25        android:protectionLevel="signature" />
+25-->[androidx.core:core:1.16.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\201b7e5aac5f3b03c25e928dc47b17d3\transformed\core-1.16.0\AndroidManifest.xml:24:9-44
+26
+27    <uses-permission android:name="com.talkcalc.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+27-->[androidx.core:core:1.16.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\201b7e5aac5f3b03c25e928dc47b17d3\transformed\core-1.16.0\AndroidManifest.xml:26:5-97
+27-->[androidx.core:core:1.16.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\201b7e5aac5f3b03c25e928dc47b17d3\transformed\core-1.16.0\AndroidManifest.xml:26:22-94
+28
+29    <application
+29-->D:\calculator\app\src\main\AndroidManifest.xml:17:5-38:19
+30        android:allowBackup="true"
+30-->D:\calculator\app\src\main\AndroidManifest.xml:18:9-35
+31        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+31-->[androidx.core:core:1.16.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\201b7e5aac5f3b03c25e928dc47b17d3\transformed\core-1.16.0\AndroidManifest.xml:28:18-86
+32        android:dataExtractionRules="@xml/data_extraction_rules"
+32-->D:\calculator\app\src\main\AndroidManifest.xml:19:9-65
+33        android:debuggable="true"
+34        android:extractNativeLibs="false"
+34-->INJECTED
+35        android:fullBackupContent="@xml/backup_rules"
+35-->D:\calculator\app\src\main\AndroidManifest.xml:20:9-54
+36        android:icon="@mipmap/ic_launcher"
+36-->D:\calculator\app\src\main\AndroidManifest.xml:21:9-43
+37        android:label="@string/app_name"
+37-->D:\calculator\app\src\main\AndroidManifest.xml:22:9-41
+38        android:roundIcon="@mipmap/ic_launcher_round"
+38-->D:\calculator\app\src\main\AndroidManifest.xml:23:9-54
+39        android:supportsRtl="true"
+39-->D:\calculator\app\src\main\AndroidManifest.xml:24:9-35
+40        android:theme="@style/Theme.TalkCalcAI"
+40-->D:\calculator\app\src\main\AndroidManifest.xml:25:9-48
+41        android:windowSoftInputMode="adjustResize" >
+41-->D:\calculator\app\src\main\AndroidManifest.xml:26:9-51
+42        <activity
+42-->D:\calculator\app\src\main\AndroidManifest.xml:28:9-37:20
+43            android:name="com.talkcalc.MainActivity"
+43-->D:\calculator\app\src\main\AndroidManifest.xml:29:13-41
+44            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+44-->D:\calculator\app\src\main\AndroidManifest.xml:31:13-87
+45            android:exported="true"
+45-->D:\calculator\app\src\main\AndroidManifest.xml:30:13-36
+46            android:theme="@style/Theme.TalkCalcAI" >
+46-->D:\calculator\app\src\main\AndroidManifest.xml:32:13-52
+47            <intent-filter>
+47-->D:\calculator\app\src\main\AndroidManifest.xml:33:13-36:29
+48                <action android:name="android.intent.action.MAIN" />
+48-->D:\calculator\app\src\main\AndroidManifest.xml:34:17-69
+48-->D:\calculator\app\src\main\AndroidManifest.xml:34:25-66
+49
+50                <category android:name="android.intent.category.LAUNCHER" />
+50-->D:\calculator\app\src\main\AndroidManifest.xml:35:17-77
+50-->D:\calculator\app\src\main\AndroidManifest.xml:35:27-74
+51            </intent-filter>
+52        </activity>
+53        <activity
+53-->[androidx.compose.ui:ui-tooling-android:1.10.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\09a6fde06176aaf6f19fc19c02fd282b\transformed\ui-tooling\AndroidManifest.xml:23:9-25:39
+54            android:name="androidx.compose.ui.tooling.PreviewActivity"
+54-->[androidx.compose.ui:ui-tooling-android:1.10.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\09a6fde06176aaf6f19fc19c02fd282b\transformed\ui-tooling\AndroidManifest.xml:24:13-71
+55            android:exported="true" />
+55-->[androidx.compose.ui:ui-tooling-android:1.10.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\09a6fde06176aaf6f19fc19c02fd282b\transformed\ui-tooling\AndroidManifest.xml:25:13-36
+56        <activity
+56-->[androidx.compose.ui:ui-test-manifest:1.10.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\1044328ef9e667783c50c64dbcdceda3\transformed\ui-test-manifest-1.10.0\AndroidManifest.xml:23:9-26:79
+57            android:name="androidx.activity.ComponentActivity"
+57-->[androidx.compose.ui:ui-test-manifest:1.10.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\1044328ef9e667783c50c64dbcdceda3\transformed\ui-test-manifest-1.10.0\AndroidManifest.xml:24:13-63
+58            android:exported="true"
+58-->[androidx.compose.ui:ui-test-manifest:1.10.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\1044328ef9e667783c50c64dbcdceda3\transformed\ui-test-manifest-1.10.0\AndroidManifest.xml:25:13-36
+59            android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+59-->[androidx.compose.ui:ui-test-manifest:1.10.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\1044328ef9e667783c50c64dbcdceda3\transformed\ui-test-manifest-1.10.0\AndroidManifest.xml:26:13-76
+60
+61        <provider
+61-->[androidx.emoji2:emoji2:1.4.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\1d6732d15c7f88275bef0042f4f86070\transformed\emoji2-1.4.0\AndroidManifest.xml:24:9-32:20
+62            android:name="androidx.startup.InitializationProvider"
+62-->[androidx.emoji2:emoji2:1.4.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\1d6732d15c7f88275bef0042f4f86070\transformed\emoji2-1.4.0\AndroidManifest.xml:25:13-67
+63            android:authorities="com.talkcalc.androidx-startup"
+63-->[androidx.emoji2:emoji2:1.4.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\1d6732d15c7f88275bef0042f4f86070\transformed\emoji2-1.4.0\AndroidManifest.xml:26:13-68
+64            android:exported="false" >
+64-->[androidx.emoji2:emoji2:1.4.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\1d6732d15c7f88275bef0042f4f86070\transformed\emoji2-1.4.0\AndroidManifest.xml:27:13-37
+65            <meta-data
+65-->[androidx.emoji2:emoji2:1.4.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\1d6732d15c7f88275bef0042f4f86070\transformed\emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+66                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+66-->[androidx.emoji2:emoji2:1.4.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\1d6732d15c7f88275bef0042f4f86070\transformed\emoji2-1.4.0\AndroidManifest.xml:30:17-75
+67                android:value="androidx.startup" />
+67-->[androidx.emoji2:emoji2:1.4.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\1d6732d15c7f88275bef0042f4f86070\transformed\emoji2-1.4.0\AndroidManifest.xml:31:17-49
+68            <meta-data
+68-->[androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\0f452db250548e647c3b4fd09055a3c9\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:29:13-31:52
+69                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+69-->[androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\0f452db250548e647c3b4fd09055a3c9\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:30:17-78
+70                android:value="androidx.startup" />
+70-->[androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\0f452db250548e647c3b4fd09055a3c9\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:31:17-49
+71            <meta-data
+71-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\5c3c2373ad482ad6180d11fbc773997a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+72                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+72-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\5c3c2373ad482ad6180d11fbc773997a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+73                android:value="androidx.startup" />
+73-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\5c3c2373ad482ad6180d11fbc773997a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+74        </provider>
+75
+76        <uses-library
+76-->[androidx.window:window:1.5.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\ba38efab475798d670cdf9746742f311\transformed\window-1.5.0\AndroidManifest.xml:23:9-25:40
+77            android:name="androidx.window.extensions"
+77-->[androidx.window:window:1.5.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\ba38efab475798d670cdf9746742f311\transformed\window-1.5.0\AndroidManifest.xml:24:13-54
+78            android:required="false" />
+78-->[androidx.window:window:1.5.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\ba38efab475798d670cdf9746742f311\transformed\window-1.5.0\AndroidManifest.xml:25:13-37
+79        <uses-library
+79-->[androidx.window:window:1.5.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\ba38efab475798d670cdf9746742f311\transformed\window-1.5.0\AndroidManifest.xml:26:9-28:40
+80            android:name="androidx.window.sidecar"
+80-->[androidx.window:window:1.5.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\ba38efab475798d670cdf9746742f311\transformed\window-1.5.0\AndroidManifest.xml:27:13-51
+81            android:required="false" />
+81-->[androidx.window:window:1.5.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\ba38efab475798d670cdf9746742f311\transformed\window-1.5.0\AndroidManifest.xml:28:13-37
+82
+83        <receiver
+83-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\5c3c2373ad482ad6180d11fbc773997a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+84            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+84-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\5c3c2373ad482ad6180d11fbc773997a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+85            android:directBootAware="false"
+85-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\5c3c2373ad482ad6180d11fbc773997a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+86            android:enabled="true"
+86-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\5c3c2373ad482ad6180d11fbc773997a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+87            android:exported="true"
+87-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\5c3c2373ad482ad6180d11fbc773997a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+88            android:permission="android.permission.DUMP" >
+88-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\5c3c2373ad482ad6180d11fbc773997a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+89            <intent-filter>
+89-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\5c3c2373ad482ad6180d11fbc773997a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+90                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+90-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\5c3c2373ad482ad6180d11fbc773997a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+90-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\5c3c2373ad482ad6180d11fbc773997a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+91            </intent-filter>
+92            <intent-filter>
+92-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\5c3c2373ad482ad6180d11fbc773997a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+93                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+93-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\5c3c2373ad482ad6180d11fbc773997a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+93-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\5c3c2373ad482ad6180d11fbc773997a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+94            </intent-filter>
+95            <intent-filter>
+95-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\5c3c2373ad482ad6180d11fbc773997a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+96                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+96-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\5c3c2373ad482ad6180d11fbc773997a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+96-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\5c3c2373ad482ad6180d11fbc773997a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+97            </intent-filter>
+98            <intent-filter>
+98-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\5c3c2373ad482ad6180d11fbc773997a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+99                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+99-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\5c3c2373ad482ad6180d11fbc773997a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+99-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.6.0\transforms\5c3c2373ad482ad6180d11fbc773997a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+100            </intent-filter>
+101        </receiver>
+102    </application>
+103
+104</manifest>

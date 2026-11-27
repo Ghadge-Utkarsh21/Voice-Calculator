@@ -1,0 +1,8 @@
+com.talkcalc.app-pngs-0 D:\calculator\app\build\generated\res\pngs\debug
+com.talkcalc.app-updated_navigation_xml-1 D:\calculator\app\build\generated\updated_navigation_xml\debug
+com.talkcalc.app-packageDebugResources-2 D:\calculator\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.talkcalc.app-packageDebugResources-3 D:\calculator\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.talkcalc.app-debug-4 D:\calculator\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.talkcalc.app-debug-5 D:\calculator\app\src\debug\res
+com.talkcalc.app-main-6 D:\calculator\app\src\main\res
+gradleHome-0 C:\Users\Lenovo\.gradle

@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">TalkCalc AI</string>
+    <string name="calculator_title">TalkCalc AI Calculator</string>
+    <string name="scientific_title">TalkCalc AI Scientific</string>
+    <string name="history_title">Calculation History</string>
+    <string name="settings_title">Settings</string>
+    <string name="welcome_title">Welcome to TalkCalc AI</string>
+</resources>
